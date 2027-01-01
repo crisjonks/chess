@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Chess</title><link rel="stylesheet" href="style.css"></head><body>
+<section id="login" class="screen"><h1>Chess</h1><button id="google" class="big">Sign in with Google</button></section>
+<section id="level" class="screen" hidden><h2>How well do you play?</h2>
+ <button class="big" data-r="400">New to chess</button><button class="big" data-r="800">Beginner</button>
+ <button class="big" data-r="1200">Intermediate</button><button class="big" data-r="1600">Advanced</button></section>
+<section id="lobby" class="screen" hidden><h2 id="me"></h2>
+ <div id="tcs"><button class="big" data-tc="3+2">3 | 2</button><button class="big" data-tc="5+0">5 min</button>
+ <button class="big" data-tc="10+0">10 min</button><button class="big" data-tc="15+10">15 | 10</button></div>
+ <p id="status"></p><button id="cancel" hidden>Cancel search</button><button id="logout">Sign out</button></section>
+<main id="game" hidden>
+ <nav><button id="chatBtn" aria-label="Chat">💬</button><button id="flip" aria-label="Flip board">⇅</button></nav>
+ <div class="player" id="top"></div><div id="board"></div><div class="player" id="bottom"></div>
+ <p id="msg"></p>
+ <footer><div class="pill"><button id="resign" aria-label="Resign">⚑</button><button id="draw" aria-label="Draw">½</button></div>
+ <div class="pill"><button id="prev" aria-label="Back">‹</button><button id="next" aria-label="Forward">›</button></div></footer>
+ <button id="again" class="big" hidden>New game</button>
+ <aside id="chat" hidden><div id="log"></div><input id="say" placeholder="Message, then Enter" maxlength="120"></aside>
+ <div id="promo" hidden></div>
+</main>
+<script type="module" src="app.js"></script></body></html>
